@@ -1,17 +1,3 @@
----
-title: Drug-Drug Interaction Safety Screener
-emoji: 💊
-colorFrom: red
-colorTo: pink
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI drug interaction checker and safety screener
-python_version: "3.10"
----
-
 # Drug Interaction Safety Screener
 
 Screens new prescriptions for drug interactions with OpenFDA and RxNorm and alerts clinicians on high risk.
